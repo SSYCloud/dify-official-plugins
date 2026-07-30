@@ -3,4 +3,5 @@
   - openai/text-embedding-3-large
   - openai/text-embedding-ada-002
   - bytedance/doubao-embedding-large
+  - ali/text-embedding-v3
   - bytedance/doubao-embedding
