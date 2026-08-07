@@ -1,99 +1,94 @@
   - deepseek/deepseek-v4-pro
-  - moonshot/kimi-k3
-  - bigmodel/glm-4.7
-  - minimax/minimax-m2.1-lightning
-  - minimax/minimax-m2.5
-  - anthropic/claude-haiku-4.5
-  - openai/gpt-5.2-codex
-  - anthropic/claude-sonnet-5
-  - minimax/minimax-m2.1
-  - anthropic/claude-sonnet-4.5:thinking
-  - longcat/longcat-2.0
+  - openai/gpt-5.6-luna
+  - bigmodel/glm-5-turbo
   - anthropic/claude-opus-5
   - google/gemini-3-flash
   - google/gemini-3.5-flash-lite
   - google/gemini-3.6-flash
   - ali/qwen3-max-2026-01-23
-  - bigmodel/glm-5-turbo
   - anthropic/claude-fable-5
+  - longcat/longcat-2.0
   - openai/gpt-5.3-chat
   - openai/gpt-5.4-mini
   - bigmodel/glm-5.1
   - anthropic/claude-sonnet-4.5
   - google/gemini-3.1-flash-lite-preview
-  - ali/qwen3.5-flash
+  - deepseek/deepseek-v4-flash
+  - anthropic/claude-sonnet-5
+  - ali/qwen3.6-35b-a3b
   - openai/gpt-5.1-codex
   - anthropic/claude-sonnet-4.6
-  - google/gemini-3.1-pro-preview
-  - anthropic/claude-haiku-4.5:thinking
-  - anthropic/claude-opus-4.5
-  - streamlake/kat-coder-air-v1
-  - streamlake/kat-coder-pro-v1
-  - openai/gpt-5.1
-  - deepseek/deepseek-v4-flash
   - openai/gpt-5.4
-  - bytedance/doubao-seed-character
-  - openai/gpt-5.6-terra
-  - bytedance/doubao-seed-evolving
-  - bytedance/doubao-seed-2-1-turbo
-  - bytedance/doubao-seed-2-1-pro
-  - ali/qwen3.5-plus
-  - openai/gpt-5.6-sol
   - openai/gpt-5.3-codex
-  - moonshot/kimi-k2
-  - bigmodel/glm-5.2
-  - moonshot/kimi-k2.7-code
   - anthropic/claude-opus-4.8
   - ali/qwen3.7-max
-  - xiaomi/mimo-v2.5
   - tencent/hy3-preview
+  - xiaomi/mimo-v2.5
   - moonshot/kimi-k2.6
-  - openai/gpt-5.6-luna
-  - deepseek/deepseek-v3.2
   - minimax/minimax-m2.7
-  - anthropic/claude-opus-4.6
-  - openai/gpt-5.1-codex-max
-  - xiaomi/mimo-v2.5-pro
-  - openai/gpt-5.5
   - moonshot/kimi-k2.5
   - ali/qwen3.7-plus
-  - ali/qwen3-coder-plus
   - google/gemini-3.5-flash
   - google/gemini-3.1-flash-lite
-  - openai/gpt-5.2
   - stepfun/step-3.5-flash-2603
   - ali/qwen3.6-max-preview
+  - xiaomi/mimo-v2.5-pro
   - anthropic/claude-opus-4.7
-  - minimax/minimax-m3
   - stepfun/step-3.5-flash
+  - openai/gpt-5.5
+  - ali/qwen3.5-plus
+  - anthropic/claude-sonnet-4.5:thinking
+  - google/gemini-3.1-pro-preview
+  - openai/gpt-5.6-terra
+  - moonshot/kimi-k2
+  - openai/gpt-5.6-sol
+  - ali/qwen3.5-flash
+  - anthropic/claude-haiku-4.5:thinking
+  - anthropic/claude-opus-4.5
+  - deepseek/deepseek-v3.2
   - openai/gpt-5.4-nano
-  - ali/qwen3.6-plus
-  - ali/qwen3.5-397b-a17b
   - deepseek/deepseek-v3.2-think
-  - ali/qwen3-max-preview
-  - ali/qwen3-max
-  - google/gemini-2.5-pro
+  - bytedance/doubao-seed-character
+  - bytedance/doubao-seed-evolving
+  - ali/qwen3.5-4b
+  - ali/qwen3.5-9b
+  - openai/gpt-5.1-codex-max
+  - ali/qwen3.5-27b
+  - ali/qwen3.5-35b-a3b
+  - ali/qwen3.5-397b-a17b
+  - ali/qwen3.5-122b-a10b
+  - ali/qwen3-coder-plus
+  - minimax/minimax-m2.5
+  - ali/qwen3.6-27b
+  - openai/gpt-5.2
+  - ali/qwen3.8-max
+  - anthropic/claude-opus-4.6
+  - anthropic/claude-haiku-4.5
+  - openai/gpt-5.1
+  - streamlake/kat-coder-pro-v1
+  - bytedance/doubao-seed-2-1-turbo
+  - minimax/minimax-m2.1
+  - bytedance/doubao-seed-2-1-pro
+  - streamlake/kat-coder-air-v1
+  - moonshot/kimi-k3
+  - bigmodel/glm-4.7
+  - minimax/minimax-m2.1-lightning
+  - bigmodel/glm-5.2
+  - moonshot/kimi-k2.7-code
+  - minimax/minimax-m3
+  - openai/gpt-5.2-codex
+  - ali/qwen3.6-plus
+  - xiaomi/mimo-v2-flash
   - x-ai/grok-4-fast
-  - bigmodel/glm-5
-  - xiaomi/mimo-v2-omni
-  - minimax/minimax-m2.7-highspeed
-  - xiaomi/mimo-v2-pro
-  - bytedance/doubao-seed-2-0-code
   - openai/gpt-5-nano
-  - x-ai/grok-4.1-fast
   - streamlake/kat-coder-exp-72b-1010
-  - bytedance/doubao-seed-2-0-mini
-  - bytedance/doubao-seed-2-0-lite
   - google/gemini-2.5-flash
   - openai/gpt-5-codex
   - openai/gpt-5
   - ali/qwen-vl-ocr
-  - bytedance/doubao-seed-1.8
-  - openai/gpt-5.4-pro
-  - bytedance/doubao-seed-2-0-pro
+  - ali/qwen3-max-preview
   - deepseek/deepseek-ocr
   - bigmodel/glm-4.6
-  - xiaomi/mimo-v2-flash
   - bigmodel/glm-4.6:thinking
   - x-ai/grok-4
   - ali/qwen3-omni-flash
@@ -103,57 +98,70 @@
   - x-ai/grok-4.5
   - openai/gpt-5.1-codex-mini
   - minimax/minimax-m2
-  - anthropic/claude-opus-4
+  - bytedance/doubao-seed-1.8
+  - ali/qwen3-max
+  - google/gemini-2.5-pro
+  - openai/gpt-5.4-pro
+  - bytedance/doubao-seed-2-0-lite
+  - bytedance/doubao-seed-2-0-mini
+  - x-ai/grok-4.1-fast
+  - bytedance/doubao-seed-2-0-code
+  - xiaomi/mimo-v2-pro
+  - xiaomi/mimo-v2-omni
+  - bytedance/doubao-seed-2-0-pro
+  - minimax/minimax-m2.7-highspeed
+  - bigmodel/glm-5
   - bytedance/doubao-seed-1.6:thinking
-  - tencent/hunyuan-turbos-vision
-  - deepseek/deepseek-v3.1-think
-  - deepseek/deepseek-v3.1
-  - anthropic/claude-sonnet-4
-  - openai/gpt-5-mini
-  - bytedance/doubao-seed-1.6
-  - bytedance/doubao-seed-1.6-flash
-  - xai/grok-code-fast-1
-  - ali/qwen3-next-80b-a3b-thinking
-  - ali/qwen3-next-80b-a3b-Instruct
+  - anthropic/claude-sonnet-4:thinking
   - ali/qwen3-coder-480b-a35b-instruct
   - anthropic/claude-opus-4.1
-  - anthropic/claude-sonnet-4:thinking
+  - deepseek/deepseek-v3.1
+  - ali/qwen3-next-80b-a3b-thinking
+  - ali/qwen3-next-80b-a3b-Instruct
+  - deepseek/deepseek-v3.1-think
+  - xai/grok-code-fast-1
+  - tencent/hunyuan-turbos-vision
+  - openai/gpt-5-mini
+  - anthropic/claude-sonnet-4
+  - bytedance/doubao-seed-1.6-flash
+  - bytedance/doubao-seed-1.6
+  - anthropic/claude-opus-4
+  - openai/o3
   - bigmodel/glm-4.5
   - moonshot/kimi-thinking-preview
-  - openai/o3
   - bigmodel/glm-4.5:thinking
-  - tencent/hunyuan-turbo-vision
   - google/gemini-2.5-flash-lite
+  - tencent/hunyuan-turbo-vision
+  - deepseek/deepseek-r1-0528
   - tencent/hunyuan-t1-vision
   - anthropic/claude-3.7-sonnet:thinking
-  - deepseek/deepseek-r1-0528
-  - bigmodel/glm-4.5-air
-  - bigmodel/glm-4.5-airx:thinking
-  - ali/qwen3-235b-a22b-instruct-2507
+  - bigmodel/glm-4.5-x
   - minimax/minimax-m1
   - bigmodel/glm-4.5-x:thinking
   - bigmodel/glm-4.5-air:thinking
-  - bigmodel/glm-4.5-x
-  - anthropic/claude-3.5-haiku
+  - bigmodel/glm-4.5-airx:thinking
+  - ali/qwen3-235b-a22b-instruct-2507
+  - bigmodel/glm-4.5-air
   - ali/qwen3-235b-a22b-thinking-2507
+  - anthropic/claude-3.5-haiku
   - moonshot/kimi-latest
-  - baidu/ernie-4.0-turbo-128k
-  - intern/intern-s2-preview
-  - intern/internvl3.5
   - ali/qwen-plus-latest
+  - intern/intern-s2-preview
   - bigmodel/glm-4.5-airx
-  - intern/intern-s1-pro
   - intern/intern-s1
+  - intern/internvl3.5
   - google/gemini-2.5-flash-live
+  - intern/intern-s1-pro
+  - baidu/ernie-4.0-turbo-128k
   - ali/qwen-plus-latest:thinking
-  - ali/qwen-turbo-latest
   - ali/qwen-turbo-latest:thinking
-  - baidu/ernie-4.5-turbo-128k
-  - x-ai/grok-3
+  - ali/qwen-turbo-latest
   - deepseek/deepseek-v3
-  - openai/gpt-oss-120b
+  - x-ai/grok-3
+  - baidu/ernie-4.5-turbo-128k
   - baidu/ernie-4.5-turbo-preview
   - openai/gpt-oss-20b
+  - openai/gpt-oss-120b
   - baidu/ernie-4.5-turbo-32k
   - baidu/ernie-4.5-turbo-vl-preview
   - meta/llama-3.3-70b-instruct
@@ -165,8 +173,8 @@
   - ali/qvq-72b
   - openai/o3-mini-high
   - openai/o3-mini
-  - openai/o1
   - openai/gpt-4.1
+  - openai/o1
   - openai/gpt-4.1-mini
   - openai/gpt-4.1-nano
   - bigmodel/glm-z1-airx
