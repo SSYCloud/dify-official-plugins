@@ -1,6 +1,6 @@
 model: deepseek/deepseek-v3
 label:
-  en_US: DeepSeek-V3:latest
+  en_US: DeepSeek-V3
 model_type: llm
 features:
   - agent-thought

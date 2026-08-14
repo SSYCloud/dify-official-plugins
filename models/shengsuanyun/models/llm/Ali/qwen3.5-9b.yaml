@@ -6,18 +6,18 @@ features:
   - agent-thought
 model_properties:
   mode: chat
-  context_size: 0
+  context_size: 256000
 parameter_rules:
   - name: max_tokens
     use_template: max_tokens
     required: true
-    default: 0
+    default: 64000
     min: 1
-    max: 0
+    max: 64000
   - name: response_format
     use_template: response_format
 pricing:
-  input: '0.0'
-  output: '0.0'
+  input: '0.000714'
+  output: '0.002142'
   currency: CNY
   unit: '0.000001'
