@@ -1,6 +1,6 @@
 model: deepseek/deepseek-v4-flash
 label:
-  en_US: DeepSeek-V4-Flash
+  en_US: DeepSeek-V4-Flash-0731
 model_type: llm
 features:
   - agent-thought
@@ -17,7 +17,7 @@ parameter_rules:
   - name: response_format
     use_template: response_format
 pricing:
-  input: '0.001428'
-  output: '0.002857'
+  input: '0.000002'
+  output: '0.000005'
   currency: CNY
   unit: '0.000001'

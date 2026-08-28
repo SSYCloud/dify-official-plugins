@@ -18,7 +18,7 @@ parameter_rules:
   - name: response_format
     use_template: response_format
 pricing:
-  input: '0.15'
-  output: '0.75'
+  input: '0.000105'
+  output: '0.000525'
   currency: CNY
   unit: '0.000001'

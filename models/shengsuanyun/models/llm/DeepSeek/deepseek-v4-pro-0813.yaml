@@ -1,6 +1,6 @@
 model: deepseek/deepseek-v4-pro-0813
 label:
-  en_US: DeepSeek-V4-Pro-0813
+  en_US: DeepSeek-V4-Pro
 model_type: llm
 features:
   - agent-thought
@@ -17,7 +17,7 @@ parameter_rules:
   - name: response_format
     use_template: response_format
 pricing:
-  input: '0.004285'
-  output: '0.008571'
+  input: '0.000005'
+  output: '0.000013'
   currency: CNY
   unit: '0.000001'

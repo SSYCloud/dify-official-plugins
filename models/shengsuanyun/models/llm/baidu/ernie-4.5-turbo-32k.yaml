@@ -4,7 +4,6 @@ label:
 model_type: llm
 features:
   - agent-thought
-  - vision
 model_properties:
   mode: chat
   context_size: 32000
@@ -18,7 +17,7 @@ parameter_rules:
   - name: response_format
     use_template: response_format
 pricing:
-  input: '0.001142'
-  output: '0.004571'
+  input: '0.000001'
+  output: '0.000003'
   currency: CNY
   unit: '0.000001'

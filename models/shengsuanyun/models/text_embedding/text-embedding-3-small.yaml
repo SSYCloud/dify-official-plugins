@@ -4,6 +4,6 @@ model_type: text-embedding
 model_properties:
   context_size: 0
 pricing:
-  input: '0.00022'
+  input: '0.000220'
   unit: '0.000001'
   currency: CNY

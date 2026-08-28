@@ -1,0 +1,24 @@
+model: ali/qwen3-vl-32b-instruct
+label:
+  en_US: Qwen3-VL-32B-Instruct
+model_type: llm
+features:
+  - agent-thought
+  - vision
+model_properties:
+  mode: chat
+  context_size: 128000
+parameter_rules:
+  - name: max_tokens
+    use_template: max_tokens
+    required: true
+    default: 32000
+    min: 1
+    max: 32000
+  - name: response_format
+    use_template: response_format
+pricing:
+  input: '0.000002'
+  output: '0.000008'
+  currency: CNY
+  unit: '0.000001'
