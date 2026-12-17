@@ -1,0 +1,39 @@
+version: 0.0.2
+type: plugin
+author: ssycloud
+name: cog
+label:
+  en_US: CogFoundry
+  zh_Hans: CogFoundry
+description:
+  en_US: Access CogFoundry chat models with a single API key, model-specific limits, vision and streaming token usage.
+  zh_Hans: 通过一个 CogFoundry API Key 使用多款对话模型，支持按模型配置参数、图像理解和流式用量统计。
+icon: icon.svg
+tags:
+  - agent
+resource:
+  memory: 268435456
+  permission:
+    model:
+      enabled: true
+      llm: true
+plugins:
+  models:
+    - provider/cog.yaml
+meta:
+  version: 0.0.1
+  arch:
+    - amd64
+    - arm64
+  runner:
+    language: python
+    version: "3.12"
+    entrypoint: main
+  minimum_dify_version: 1.0.0
+created_at: 2026-12-17T14:01:26+08:00
+repo: https://github.com/SSYCloud/dify-official-plugins
+contact: support@cogfoundry.ai
+privacy: PRIVACY.md
+network:
+  domains:
+    - router.cogfoundry.ai

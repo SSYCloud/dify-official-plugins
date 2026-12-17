@@ -1,0 +1,23 @@
+model: tencent/hy4-flash
+label:
+  en_US: Hy4 flash
+model_type: llm
+features:
+- agent-thought
+- vision
+model_properties:
+  mode: chat
+  context_size: 1000000
+parameter_rules:
+- name: max_tokens
+  use_template: max_tokens
+  default: 64000
+  min: 1
+  max: 64000
+- name: response_format
+  use_template: response_format
+pricing:
+  input: '1.75'
+  output: '7'
+  currency: USD
+  unit: '0.000001'

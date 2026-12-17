@@ -1,0 +1,23 @@
+model: bytedance/doubao-seed-2-1-turbo
+label:
+  en_US: Seed 2.1 turbo
+model_type: llm
+features:
+- agent-thought
+- vision
+model_properties:
+  mode: chat
+  context_size: 256000
+parameter_rules:
+- name: max_tokens
+  use_template: max_tokens
+  default: 256000
+  min: 1
+  max: 256000
+- name: response_format
+  use_template: response_format
+pricing:
+  input: '21'
+  output: '105'
+  currency: USD
+  unit: '0.000001'

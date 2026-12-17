@@ -1,0 +1,112 @@
+provider: cog
+label:
+  en_US: CogFoundry
+  zh_Hans: CogFoundry
+description:
+  en_US: Chat models available through CogFoundry.
+  zh_Hans: 通过 CogFoundry 使用多款对话模型。
+icon_small:
+  en_US: icon.svg
+icon_large:
+  en_US: icon.svg
+background: "#F5F5F5"
+help:
+  title:
+    en_US: Get your CogFoundry API key
+    zh_Hans: 从 CogFoundry 获取 API Key
+  url:
+    en_US: https://console.cogfoundry.ai/api-keys
+supported_model_types:
+  - llm
+configurate_methods:
+  - predefined-model
+  - customizable-model
+provider_credential_schema:
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your CogFoundry API key
+        zh_Hans: 输入 CogFoundry API Key
+    - variable: validation_model
+      label:
+        en_US: Model for the billable key check
+        zh_Hans: 密钥验证模型（会产生少量费用）
+      type: text-input
+      required: false
+      placeholder:
+        en_US: deepseek/deepseek-v4-flash
+model_credential_schema:
+  model:
+    label:
+      en_US: Model ID
+      zh_Hans: 模型 ID
+    placeholder:
+      en_US: Enter the full CogFoundry model ID
+      zh_Hans: 输入 CogFoundry 中的完整模型 ID
+  credential_form_schemas:
+    - variable: api_key
+      label:
+        en_US: API Key
+      type: secret-input
+      required: true
+      placeholder:
+        en_US: Enter your CogFoundry API key
+        zh_Hans: 输入 CogFoundry API Key
+    - variable: context_size
+      label:
+        en_US: Context window (tokens)
+        zh_Hans: 上下文长度（tokens）
+      type: text-input
+      required: true
+      default: "4096"
+    - variable: max_tokens_to_sample
+      label:
+        en_US: Maximum output tokens
+        zh_Hans: 最大输出 token 数
+      type: text-input
+      required: true
+      default: "4096"
+    - variable: vision_support
+      label:
+        en_US: Vision
+        zh_Hans: 图像理解
+      type: select
+      default: not_support
+      options:
+        - value: not_support
+          label:
+            en_US: Disabled
+            zh_Hans: 关闭
+        - value: support
+          label:
+            en_US: Enabled
+            zh_Hans: 开启
+    - variable: function_calling_type
+      label:
+        en_US: Tool calling
+        zh_Hans: 工具调用
+      type: select
+      default: no_call
+      options:
+        - value: no_call
+          label:
+            en_US: Disabled
+            zh_Hans: 关闭
+        - value: tool_call
+          label:
+            en_US: Enabled
+            zh_Hans: 开启
+models:
+  llm:
+    position: models/llm/_position.yaml
+    predefined:
+      - "models/llm/*/*.yaml"
+extra:
+  python:
+    provider_source: provider/cog.py
+    model_sources:
+      - models/llm/llm.py

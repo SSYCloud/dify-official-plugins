@@ -1,0 +1,23 @@
+model: bytedance/doubao-seed-character
+label:
+  en_US: Seed Character
+model_type: llm
+features:
+- agent-thought
+- vision
+model_properties:
+  mode: chat
+  context_size: 128000
+parameter_rules:
+- name: max_tokens
+  use_template: max_tokens
+  default: 96000
+  min: 1
+  max: 96000
+- name: response_format
+  use_template: response_format
+pricing:
+  input: '5.6'
+  output: '14'
+  currency: USD
+  unit: '0.000001'
