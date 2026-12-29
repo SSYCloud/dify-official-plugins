@@ -3,8 +3,8 @@ label:
   en_US: ShengSuanYun AI Gateway
   zh_Hans: 胜算云 AI 网关
 description:
-  en_US: Use GPT, Claude, Gemini, DeepSeek, Qwen, and more with one API key. Manage budgets and access by project. Enterprise adds weighted routing, failover, and BYOK.
-  zh_Hans: 一个 API Key 接入 GPT、Claude、Gemini、DeepSeek、通义千问等主流模型。按项目统一管理预算、权限，支持权重分流、故障转移和自带密钥（BYOK）。
+  en_US: Access GPT, Claude, Gemini, DeepSeek, Qwen, and more with one API key. Generate text, images, and videos, create embeddings, and manage model access, budgets, and usage in one place.
+  zh_Hans: 一个 API Key 接入 GPT、Claude、Gemini、DeepSeek、通义千问等主流模型，支持对话、文本向量化、图片和视频生成。统一管理模型权限、预算与调用用量。
 icon_small:
   en_US: "icon_s_en.svg"
 icon_large:

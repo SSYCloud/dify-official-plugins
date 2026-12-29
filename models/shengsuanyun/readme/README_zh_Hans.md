@@ -1,7 +1,3 @@
-# 胜算云 AI 网关
-
-**作者** `ssycloud/shengsuanyun`
-
 ## 在 Dify 里选模型，在胜算云统一管理调用
 
 通过胜算云 AI 网关，你可以在 Dify 的工作流、智能体和对话应用中使用不同供应商的模型，无需分别申请和管理多家供应商的 API Key。
@@ -20,8 +16,6 @@
 3. **连接 Dify。** 在 Dify「集成 → 模型供应商」中找到胜算云 AI 网关，填写 API Key 并保存。
 4. **试运行。** 在工作流或智能体中，从「胜算云 AI 网关」下选择一个可用模型，发送测试消息。收到回复后，可在胜算云「调用日志」中按时间和模型核对本次请求。
 
-> 保存时会发送一次计费的 `ping` 请求，最多输出 5 个 token。默认验证模型是 `deepseek/deepseek-v4-flash`。如果密钥限制了可用模型，请填写有权限的对话模型 ID。
-
 ## 可用模型与计费
 
 可用模型取决于插件版本和项目密钥权限。权重分流与故障转移需要胜算云企业版，且请求须使用已配置的路由 ID。直接指定模型 ID 时，这些路由策略不会生效。
@@ -33,27 +27,3 @@
 胜算云为开发者和企业提供统一的 AI 模型接入与管理服务，支持多供应商模型调用、智能路由、权限管理和成本分析，帮助团队更高效地构建和运营 AI 应用。
 
 [官方网站](https://www.shengsuanyun.com/) ｜ [获取 API Key](https://enterprise.shengsuanyun.com/) ｜ [使用文档](https://lean.shengsuanyun.com/apidocs/egw-start)
-
-## 配置说明
-
-默认地址为 `https://router.shengsuanyun.com/api/v1`。只有在使用可信的自有网关时才修改 Base URL，密钥和输入内容都会发往该地址。添加自定义对话模型时，请填写完整模型 ID、上下文长度和最大输出 token 数，按模型能力开启图像理解或工具调用。
-
-如果已安装其他发布账号下的胜算云插件，请在新插件里重新配置密钥。先在工作流副本中切换供应商和模型，验证通过后再更新正式应用。
-
-## 生成图片和视频
-
-在支持模型轮询的工作流 LLM 节点里选择 `bytedance/doubao-seedream-5-5`，把“日出时，一艘蓝色帆船缓缓驶过灯塔”写入最后一条 **USER** 消息即可生成图片。
-
-需要设置更多参数时，按[多媒体模型目录](https://router.shengsuanyun.com/api/v1/models/multimodal)中对应模型的 `input_schema` 填写 JSON 对象。例如选择 `bytedance/doubao-seedance-2-0` 后，可以用下面的内容生成视频。
-
-```json
-{"content":[{"type":"text","text":"日出时，一艘蓝色帆船缓缓驶过灯塔，镜头跟随帆船向前移动。"}]}
-```
-
-模型 ID 由节点选择决定。引用素材时请在 JSON 中填写 URL，请勿附加文件、回调地址或密钥。节点返回文本或临时文件链接，请及时保存。任务超时后请先在胜算云查看状态，避免重复提交产生费用。
-
-## 用量与支持
-
-内置[对话模型](https://router.shengsuanyun.com/api/v1/models)、多媒体模型、向量模型和语音预设随插件版本更新。Dify 可根据 token 用量和目录单价估算费用，缺少数据时可能显示为零。
-
-查看[隐私说明](../PRIVACY.md)。如需帮助，请将插件版本、模型 ID 和请求 ID 发至 [support@shengsuanyun.com](mailto:support@shengsuanyun.com)，请勿发送 API Key。
