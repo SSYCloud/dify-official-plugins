@@ -1,6 +1,6 @@
 # ShengSuanYun AI Gateway
 
-**Author** `ssycloud/shengsuanyun` · [简体中文](readme/README_zh_Hans.md) · [Privacy](PRIVACY.md)
+**Author** `ssycloud/shengsuanyun` · [Simplified Chinese](readme/README_zh_Hans.md) · [Source code](https://github.com/SSYCloud/dify-official-plugins/tree/ssy/models/shengsuanyun) · [Privacy](PRIVACY.md)
 
 ## Choose models in Dify. Manage access and costs in ShengSuanYun.
 
