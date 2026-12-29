@@ -1,10 +1,10 @@
 provider: shengsuanyun
 label:
-  en_US: "ShengSuanYun"
-  zh_Hans: "胜算云"
+  en_US: ShengSuanYun AI Gateway
+  zh_Hans: 胜算云 AI 网关
 description:
-  en_US: "Models provided by ShengSuanYun."
-  zh_Hans: "胜算云提供的AI模型。"
+  en_US: Use GPT, Claude, Gemini, DeepSeek, Qwen, and more with one API key. Manage budgets and access by project. Enterprise adds weighted routing, failover, and BYOK.
+  zh_Hans: 一个 API Key 接入 GPT、Claude、Gemini、DeepSeek、通义千问等主流模型。按项目统一管理预算、权限，支持权重分流、故障转移和自带密钥（BYOK）。
 icon_small:
   en_US: "icon_s_en.svg"
 icon_large:
@@ -12,10 +12,11 @@ icon_large:
 background: "#E5E7EB"
 help:
   title:
-    en_US: "Get your API Key from ShengSuanYun"
-    zh_Hans: "从胜算云获取 API Key"
+    en_US: Get an API key
+    zh_Hans: 获取 API Key
   url:
-    en_US: "https://console.shengsuanyun.com/user/keys"
+    en_US: "https://enterprise.shengsuanyun.com/"
+    zh_Hans: "https://enterprise.shengsuanyun.com/"
 supported_model_types:
   - llm
   - "text-embedding"
@@ -26,11 +27,11 @@ configurate_methods:
 model_credential_schema:
   model:
     label:
-      en_US: Model Name
-      zh_Hans: 模型名称
+      en_US: Model ID
+      zh_Hans: 模型 ID
     placeholder:
-      en_US: Enter your model name
-      zh_Hans: 输入模型名称
+      en_US: Enter the full ShengSuanYun model ID
+      zh_Hans: 输入胜算云的完整模型 ID
   credential_form_schemas:
     - variable: api_key
       label:
@@ -94,6 +95,24 @@ model_credential_schema:
           label:
             en_US: Not Support
             zh_Hans: 不支持
+    - variable: function_calling_type
+      show_on:
+        - variable: __model_type
+          value: llm
+      label:
+        en_US: Tool calling
+        zh_Hans: 工具调用
+      type: select
+      default: no_call
+      options:
+        - value: no_call
+          label:
+            en_US: Disabled
+            zh_Hans: 关闭
+        - value: tool_call
+          label:
+            en_US: Enabled
+            zh_Hans: 开启
 provider_credential_schema:
   credential_form_schemas:
     - variable: api_key
@@ -104,6 +123,14 @@ provider_credential_schema:
       placeholder:
         zh_Hans: 在此输入您的 API Key
         en_US: Enter your API Key
+    - variable: validation_model
+      label:
+        en_US: Chat model for the billable key check
+        zh_Hans: 密钥验证模型（会产生少量费用）
+      type: text-input
+      required: false
+      placeholder:
+        en_US: deepseek/deepseek-v4-flash
     - label:
         en_US: Base URL
         zh_Hans: Base URL

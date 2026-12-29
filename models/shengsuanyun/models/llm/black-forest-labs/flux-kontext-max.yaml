@@ -1,0 +1,8 @@
+model: black-forest-labs/flux-kontext-max
+label:
+  en_US: Flux-kontext-max
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

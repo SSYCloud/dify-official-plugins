@@ -1,0 +1,8 @@
+model: runway/eleven_text_to_sound_v2
+label:
+  en_US: Eleven Text To Sound V2
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: ali/paraformer-v2
+label:
+  en_US: Paraformer-V2
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

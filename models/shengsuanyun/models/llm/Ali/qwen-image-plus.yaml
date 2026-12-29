@@ -1,0 +1,8 @@
+model: ali/qwen-image-plus
+label:
+  en_US: Qwen-Image-Plus
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

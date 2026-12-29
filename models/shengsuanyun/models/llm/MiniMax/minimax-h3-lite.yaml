@@ -1,0 +1,8 @@
+model: minimax/minimax-h3-lite
+label:
+  en_US: MiniMax H3 Lite
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

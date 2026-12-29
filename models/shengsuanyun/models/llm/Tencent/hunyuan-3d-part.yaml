@@ -1,0 +1,8 @@
+model: tencent/hunyuan-3d-part
+label:
+  en_US: Tencent Hunyuan 3D 组件生成
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

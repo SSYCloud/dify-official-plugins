@@ -1,0 +1,8 @@
+model: vidu/viduq3-pro
+label:
+  en_US: ViduQ3-Pro
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

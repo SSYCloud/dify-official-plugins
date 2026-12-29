@@ -1,0 +1,8 @@
+model: minimax/s2v-01
+label:
+  en_US: S2V-01
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

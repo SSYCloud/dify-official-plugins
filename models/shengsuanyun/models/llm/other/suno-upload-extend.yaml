@@ -1,0 +1,8 @@
+model: suno-upload-extend
+label:
+  en_US: Suno-upload-extend
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

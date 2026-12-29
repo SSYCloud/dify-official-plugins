@@ -1,0 +1,8 @@
+model: tripo/texture_v3.0
+label:
+  en_US: Tripo 贴图 3.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,18 +1,9 @@
-import logging
-from collections.abc import Mapping
 from dify_plugin import ModelProvider
 from dify_plugin.entities.model import ModelType
-from dify_plugin.errors.model import CredentialsValidateFailedError
 
-logger = logging.getLogger(__name__)
 
 class ShengsuanyunModelProvider(ModelProvider):
     def validate_provider_credentials(self, credentials: dict) -> None:
-        try:
-            model_instance = self.get_model_instance(ModelType.LLM)
-            model_instance.validate_credentials(model="anthropic/claude-sonnet-4", credentials=credentials)
-        except CredentialsValidateFailedError as ex:
-            raise ex
-        except Exception as ex:
-            logger.exception(f"{self.get_provider_schema().provider} credentials validate failed")
-            raise ex
+        # The public /models catalog does not authenticate the key.
+        model = (credentials.get("validation_model") or "").strip() or "deepseek/deepseek-v4-flash"
+        self.get_model_instance(ModelType.LLM).validate_credentials(model, credentials)

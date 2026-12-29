@@ -1,0 +1,8 @@
+model: bytedance/doubao-seedream-3.0-t2i
+label:
+  en_US: Doubao Seedream 3.0 T2I
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

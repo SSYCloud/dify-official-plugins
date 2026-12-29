@@ -1,0 +1,8 @@
+model: runway/gen3a_turbo
+label:
+  en_US: Gen3a Turbo
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

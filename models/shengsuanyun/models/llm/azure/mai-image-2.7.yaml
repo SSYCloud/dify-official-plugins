@@ -1,0 +1,8 @@
+model: azure/mai-image-2.7
+label:
+  en_US: MAI Image 2.7
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: google/gemini-nano-banana-2.1
+label:
+  en_US: Gemini Nano Banana 2.1
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

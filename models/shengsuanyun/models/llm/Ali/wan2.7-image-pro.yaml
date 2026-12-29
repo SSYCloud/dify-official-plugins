@@ -1,0 +1,8 @@
+model: ali/wan2.7-image-pro
+label:
+  en_US: Wan2.7-Image-Pro
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

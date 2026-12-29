@@ -1,0 +1,8 @@
+model: ali/wan2.5-t2v-preview
+label:
+  en_US: 通义万相2.5-文生视频-Preview
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

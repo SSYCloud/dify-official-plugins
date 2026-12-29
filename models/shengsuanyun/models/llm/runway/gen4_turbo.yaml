@@ -1,0 +1,8 @@
+model: runway/gen4_turbo
+label:
+  en_US: Gen4 Turbo
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

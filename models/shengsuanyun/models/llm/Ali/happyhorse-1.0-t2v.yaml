@@ -1,0 +1,8 @@
+model: ali/happyhorse-1.0-t2v
+label:
+  en_US: HappyHorse-1.0-T2V
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

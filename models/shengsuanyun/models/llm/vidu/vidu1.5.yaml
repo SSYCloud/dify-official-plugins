@@ -1,0 +1,8 @@
+model: vidu/vidu1.5
+label:
+  en_US: Vidu1.5
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

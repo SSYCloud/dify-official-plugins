@@ -1,0 +1,8 @@
+model: bytedance/doubao-seedance-2-5-flash
+label:
+  en_US: Doubao-Seedance-2.5-Flash
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

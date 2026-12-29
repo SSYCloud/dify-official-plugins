@@ -1,9 +1,0 @@
-name: Qwen3-Reranker-4B
-model: ali/qwen3-reranker-4b
-model_type: text-embedding
-model_properties:
-  context_size: 256000
-pricing:
-  input: '0.001400'
-  unit: '0.000001'
-  currency: CNY

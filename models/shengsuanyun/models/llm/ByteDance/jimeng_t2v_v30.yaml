@@ -1,0 +1,8 @@
+model: bytedance/jimeng_t2v_v30
+label:
+  en_US: 即梦3.0-文生视频-720P
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

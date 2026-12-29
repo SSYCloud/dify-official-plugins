@@ -1,0 +1,8 @@
+model: bytedance/jimeng_i2v_recamera_v30
+label:
+  en_US: 即梦3.0-图生视频-运镜-720P
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

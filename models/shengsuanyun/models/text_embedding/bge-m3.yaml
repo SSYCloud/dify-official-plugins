@@ -1,9 +1,9 @@
-name: bge-m3
 model: baai/bge-m3
+label:
+  en_US: bge-m3
 model_type: text-embedding
-model_properties:
-  context_size: 0
+model_properties: {}
 pricing:
-  input: '0.005000'
-  unit: '0.000001'
+  input: '0.5'
   currency: CNY
+  unit: '0.000001'

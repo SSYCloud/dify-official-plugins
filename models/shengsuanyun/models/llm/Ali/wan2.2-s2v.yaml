@@ -1,0 +1,8 @@
+model: ali/wan2.2-s2v
+label:
+  en_US: 通义万相2.2-数字人-S2V
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

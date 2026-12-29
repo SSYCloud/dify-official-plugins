@@ -1,0 +1,8 @@
+model: suno-add-instrumental
+label:
+  en_US: Suno-add-instrumental
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

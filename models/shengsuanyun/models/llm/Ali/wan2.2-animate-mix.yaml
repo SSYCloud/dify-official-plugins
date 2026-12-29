@@ -1,0 +1,8 @@
+model: ali/wan2.2-animate-mix
+label:
+  en_US: 通义万相2.2-数字人-Animate-视频换人
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

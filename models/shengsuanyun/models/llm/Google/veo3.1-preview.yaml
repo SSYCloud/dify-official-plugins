@@ -1,0 +1,8 @@
+model: google/veo3.1-preview
+label:
+  en_US: Veo3.1
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

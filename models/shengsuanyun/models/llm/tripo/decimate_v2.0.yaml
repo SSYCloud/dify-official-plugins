@@ -1,0 +1,8 @@
+model: tripo/decimate_v2.0
+label:
+  en_US: Tripo 重拓扑 2.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

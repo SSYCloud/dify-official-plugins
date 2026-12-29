@@ -1,0 +1,8 @@
+model: bytedance/doubao-seed-audio-1-5
+label:
+  en_US: Seed Audio 1.5
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

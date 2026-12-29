@@ -3,22 +3,21 @@ label:
   en_US: Claude Opus 4.6
 model_type: llm
 features:
-  - agent-thought
-  - vision
+- agent-thought
+- vision
 model_properties:
   mode: chat
   context_size: 1000000
 parameter_rules:
-  - name: max_tokens
-    use_template: max_tokens
-    required: true
-    default: 128000
-    min: 1
-    max: 128000
-  - name: response_format
-    use_template: response_format
+- name: max_tokens
+  use_template: max_tokens
+  default: 128000
+  min: 1
+  max: 128000
+- name: response_format
+  use_template: response_format
 pricing:
-  input: '0.000035'
-  output: '0.000175'
+  input: '35'
+  output: '175'
   currency: CNY
   unit: '0.000001'

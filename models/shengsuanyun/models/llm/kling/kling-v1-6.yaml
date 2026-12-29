@@ -1,0 +1,8 @@
+model: kling/kling-v1-6
+label:
+  en_US: KlingV1.6
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

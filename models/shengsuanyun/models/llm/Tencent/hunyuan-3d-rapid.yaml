@@ -1,0 +1,8 @@
+model: tencent/hunyuan-3d-rapid
+label:
+  en_US: Tencent Hunyuan 3D 极速版
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

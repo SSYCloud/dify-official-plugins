@@ -1,0 +1,8 @@
+model: openai/gpt-image-1-mini
+label:
+  en_US: GPT-Image-mini
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: minimax/i2v-01-director
+label:
+  en_US: I2V-01-Director
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

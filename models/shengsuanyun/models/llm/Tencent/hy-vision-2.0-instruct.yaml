@@ -1,0 +1,23 @@
+model: tencent/hy-vision-2.0-instruct
+label:
+  en_US: HY-Vision-2.0-Instruct
+model_type: llm
+features:
+- agent-thought
+- vision
+model_properties:
+  mode: chat
+  context_size: 44000
+parameter_rules:
+- name: max_tokens
+  use_template: max_tokens
+  default: 16000
+  min: 1
+  max: 16000
+- name: response_format
+  use_template: response_format
+pricing:
+  input: '7.5'
+  output: '17.5'
+  currency: CNY
+  unit: '0.000001'

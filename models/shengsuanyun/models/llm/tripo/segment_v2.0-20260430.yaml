@@ -1,0 +1,8 @@
+model: tripo/segment_v2.0-20260430
+label:
+  en_US: Tripo 网格分割 2.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

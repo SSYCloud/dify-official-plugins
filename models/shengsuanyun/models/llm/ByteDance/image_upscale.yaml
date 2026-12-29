@@ -1,0 +1,8 @@
+model: bytedance/image_upscale
+label:
+  en_US: 图像放大
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

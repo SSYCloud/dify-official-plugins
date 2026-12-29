@@ -1,0 +1,8 @@
+model: minimax/minimax-h3-highspeed
+label:
+  en_US: MiniMax-H3-Highspeed
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

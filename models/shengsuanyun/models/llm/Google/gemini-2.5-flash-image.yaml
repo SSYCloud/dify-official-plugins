@@ -1,0 +1,8 @@
+model: google/gemini-2.5-flash-image
+label:
+  en_US: Gemini-2.5-flash-image
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

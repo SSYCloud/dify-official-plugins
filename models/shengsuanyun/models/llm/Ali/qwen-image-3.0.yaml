@@ -1,0 +1,8 @@
+model: ali/qwen-image-3.0
+label:
+  en_US: Qwen-Image-3.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

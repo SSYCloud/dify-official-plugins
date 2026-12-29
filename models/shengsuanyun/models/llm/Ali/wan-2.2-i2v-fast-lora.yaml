@@ -1,0 +1,8 @@
+model: ali/wan-2.2-i2v-fast-lora
+label:
+  en_US: 通义万相2.2-图生视频-Fast-Lora
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -3,21 +3,20 @@ label:
   en_US: GLM-5-Turbo
 model_type: llm
 features:
-  - agent-thought
+- agent-thought
 model_properties:
   mode: chat
   context_size: 200000
 parameter_rules:
-  - name: max_tokens
-    use_template: max_tokens
-    required: true
-    default: 128000
-    min: 1
-    max: 128000
-  - name: response_format
-    use_template: response_format
+- name: max_tokens
+  use_template: max_tokens
+  default: 128000
+  min: 1
+  max: 128000
+- name: response_format
+  use_template: response_format
 pricing:
-  input: '0.000005'
-  output: '0.000022'
+  input: '5'
+  output: '22'
   currency: CNY
   unit: '0.000001'

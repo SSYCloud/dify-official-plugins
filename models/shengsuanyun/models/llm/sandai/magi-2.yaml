@@ -1,0 +1,8 @@
+model: sandai/magi-2
+label:
+  en_US: MAGI-2
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

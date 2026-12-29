@@ -1,0 +1,8 @@
+model: kling/kling-v2-1-master
+label:
+  en_US: Kling V2.1 Master
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

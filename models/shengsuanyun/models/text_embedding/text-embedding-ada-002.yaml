@@ -1,9 +1,9 @@
-name: text-embedding-ada-002
 model: openai/text-embedding-ada-002
+label:
+  en_US: text-embedding-ada-002
 model_type: text-embedding
-model_properties:
-  context_size: 0
+model_properties: {}
 pricing:
-  input: '0.001100'
+  input: '0.11'
+  currency: USD
   unit: '0.000001'
-  currency: CNY

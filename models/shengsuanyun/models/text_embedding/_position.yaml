@@ -1,15 +1,10 @@
-  - ali/qwen3-reranker-0.6b
-  - ali/qwen3-reranker-4b
-  - ali/qwen3-vl-reranker-8b
-  - ali/qwen3-embedding-0.6b
-  - ali/qwen3-vl-embedding-8b
-  - ali/qwen3-reranker-8b
-  - ali/qwen3-embedding-4b
-  - ali/qwen3-embedding-8b
-  - baai/bge-m3
-  - openai/text-embedding-3-small
-  - openai/text-embedding-3-large
-  - openai/text-embedding-ada-002
-  - bytedance/doubao-embedding-large
-  - ali/text-embedding-v3
-  - bytedance/doubao-embedding
+- ali/qwen3-vl-embedding
+- ali/qwen3-vl-embedding-8b
+- ali/qwen3-embedding-0.6b
+- openai/text-embedding-ada-002
+- openai/text-embedding-3-large
+- openai/text-embedding-3-small
+- baai/bge-m3
+- bytedance/doubao-embedding
+- ali/text-embedding-v3
+- bytedance/doubao-embedding-large

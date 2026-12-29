@@ -1,0 +1,8 @@
+model: kling/kling-4.5-preview
+label:
+  en_US: Kling 4.5 Preview
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

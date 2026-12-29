@@ -1,0 +1,8 @@
+model: bytedance/image_enhance
+label:
+  en_US: 图像增强
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

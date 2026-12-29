@@ -3,22 +3,21 @@ label:
   en_US: Grok 4.6
 model_type: llm
 features:
-  - agent-thought
-  - vision
+- agent-thought
+- vision
 model_properties:
   mode: chat
-  context_size: 2000000
+  context_size: 500000
 parameter_rules:
-  - name: max_tokens
-    use_template: max_tokens
-    required: true
-    default: 30000
-    min: 1
-    max: 30000
-  - name: response_format
-    use_template: response_format
+- name: max_tokens
+  use_template: max_tokens
+  default: 500000
+  min: 1
+  max: 500000
+- name: response_format
+  use_template: response_format
 pricing:
-  input: '0.000014'
-  output: '0.000042'
+  input: '14'
+  output: '42'
   currency: CNY
   unit: '0.000001'

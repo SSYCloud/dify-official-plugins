@@ -1,0 +1,8 @@
+model: ali/wan-2.2-t2i-lora
+label:
+  en_US: 通义万相2.2-文生图-Lora
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: ali/happywan-prime
+label:
+  en_US: HappyWan-Prime
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

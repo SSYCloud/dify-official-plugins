@@ -1,0 +1,8 @@
+model: tencent/hunyuan-tts
+label:
+  en_US: Hunyuan TTS
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

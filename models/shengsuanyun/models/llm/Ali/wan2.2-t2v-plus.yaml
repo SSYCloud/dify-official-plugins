@@ -1,0 +1,8 @@
+model: ali/wan2.2-t2v-plus
+label:
+  en_US: 通义万相2.2-文生视频-Plus
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: bytedance/jimeng_v40
+label:
+  en_US: 即梦4.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

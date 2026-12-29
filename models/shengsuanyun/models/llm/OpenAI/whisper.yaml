@@ -1,0 +1,8 @@
+model: openai/whisper
+label:
+  en_US: Whisper
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,23 @@
+model: agnes-3.0-flash
+label:
+  en_US: Agnes 3.0 flash
+model_type: llm
+features:
+- agent-thought
+- vision
+model_properties:
+  mode: chat
+  context_size: 512000
+parameter_rules:
+- name: max_tokens
+  use_template: max_tokens
+  default: 65500
+  min: 1
+  max: 65500
+- name: response_format
+  use_template: response_format
+pricing:
+  input: '0'
+  output: '0'
+  currency: CNY
+  unit: '0.000001'

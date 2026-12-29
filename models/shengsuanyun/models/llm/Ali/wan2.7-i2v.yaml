@@ -1,0 +1,8 @@
+model: ali/wan2.7-i2v
+label:
+  en_US: Wan2.7-I2V
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

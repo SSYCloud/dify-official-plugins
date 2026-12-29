@@ -1,0 +1,8 @@
+model: runway/eleven_multilingual_v2
+label:
+  en_US: Eleven Multilingual V2
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: kling/lipsync
+label:
+  en_US: Lipsync
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

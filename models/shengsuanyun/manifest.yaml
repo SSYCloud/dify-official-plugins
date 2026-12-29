@@ -1,13 +1,13 @@
-version: 0.1.2
+version: 0.0.1
 type: plugin
-author: langgenius
+author: ssycloud
 name: shengsuanyun
 label:
-  en_US: shengsuanyun
-  zh_Hans: 胜算云
+  en_US: ShengSuanYun AI Gateway
+  zh_Hans: 胜算云 AI 网关
 description:
-  en_US: ShengSuanYun is a professional AI computing power platform. It aims to provide users with affordable GPU computing resources and create a cloud platform integrating development and elastic inference for AI developers and manufacturers. With massive GPU computing resources, it makes AI development easier.
-  zh_Hans: 胜算云是由上海胜算速惠云科技打造的专业AI算力平台，旨在为用户提供经济实惠的GPU算力资源，为AI开发者 和厂商打造集开发与弹性推理为一体的云平台。拥有海量的GPU算力资源，让AI开发变得更加轻松。
+  en_US: Use GPT, Claude, Gemini, DeepSeek, Qwen, and more with one API key. Manage budgets and access by project. Enterprise adds weighted routing, failover, and BYOK.
+  zh_Hans: 一个 API Key 接入 GPT、Claude、Gemini、DeepSeek、通义千问等主流模型。按项目统一管理预算、权限，支持权重分流、故障转移和自带密钥（BYOK）。
 icon: icon.svg
 icon_dark: icon-dark.svg
 resource:
@@ -18,15 +18,11 @@ resource:
       llm: true
       tts: true
       text_embedding: true
-    endpoint:
-      enabled: true
-    tool:
-      enabled: true
 plugins:
   models:
     - provider/shengsuanyun.yaml
 meta:
-  version: 0.1.2
+  version: 0.0.1
   arch:
     - amd64
     - arm64
@@ -34,7 +30,8 @@ meta:
     language: python
     version: "3.12"
     entrypoint: main
-  minimum_dify_version: 0.0.1
-created_at: 2025-11-13T10:17:59.833374244+08:00
-repo: https://github.com/shengsuan/dify-official-plugins
-verified: false
+  minimum_dify_version: 1.0.0
+created_at: 2026-12-28T14:52:00+08:00
+repo: https://github.com/SSYCloud/dify-official-plugins
+contact: support@shengsuanyun.com
+privacy: PRIVACY.md

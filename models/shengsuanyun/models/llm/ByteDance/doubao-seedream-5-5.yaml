@@ -1,0 +1,8 @@
+model: bytedance/doubao-seedream-5-5
+label:
+  en_US: Doubao Seedream 5.5
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: tripo/h3.5
+label:
+  en_US: Tripo H3.5
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

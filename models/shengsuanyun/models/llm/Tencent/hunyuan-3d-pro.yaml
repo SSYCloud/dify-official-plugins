@@ -1,0 +1,8 @@
+model: tencent/hunyuan-3d-pro
+label:
+  en_US: Tencent Hunyuan 3D 专业版
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

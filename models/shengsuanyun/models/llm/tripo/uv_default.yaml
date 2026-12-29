@@ -1,0 +1,8 @@
+model: tripo/uv_default
+label:
+  en_US: Tripo 智能 UV
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

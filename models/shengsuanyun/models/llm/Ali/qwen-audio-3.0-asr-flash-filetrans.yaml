@@ -1,0 +1,8 @@
+model: ali/qwen-audio-3.0-asr-flash-filetrans
+label:
+  en_US: Qwen-Audio-3.0-ASR-Flash-filetrans
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: tripo/p
+label:
+  en_US: Tripo 3D生成 P系列
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

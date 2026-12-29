@@ -1,0 +1,8 @@
+model: ali/wan2.6-r2v
+label:
+  en_US: 通义万相2.6-参考生视频
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

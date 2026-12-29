@@ -1,0 +1,8 @@
+model: bytedance/jimeng_t2v_v30_1080p
+label:
+  en_US: 即梦3.0-文生视频-1080P
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

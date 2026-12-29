@@ -1,0 +1,8 @@
+model: ali/z-image-turbo
+label:
+  en_US: Z-Image-Turbo
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

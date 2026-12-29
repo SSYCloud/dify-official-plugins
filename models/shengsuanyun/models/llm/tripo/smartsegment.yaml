@@ -1,0 +1,8 @@
+model: tripo/smartsegment
+label:
+  en_US: Tripo 智能分割
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

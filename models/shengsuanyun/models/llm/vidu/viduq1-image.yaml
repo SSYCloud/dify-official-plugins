@@ -1,0 +1,8 @@
+model: vidu/viduq1-image
+label:
+  en_US: ViduQ1-image
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

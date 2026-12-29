@@ -1,0 +1,8 @@
+model: suno-upload-cover
+label:
+  en_US: Suno-upload-cover
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

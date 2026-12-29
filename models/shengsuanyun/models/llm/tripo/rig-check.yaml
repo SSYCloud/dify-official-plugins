@@ -1,0 +1,8 @@
+model: tripo/rig-check
+label:
+  en_US: Tripo 绑骨前检查
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

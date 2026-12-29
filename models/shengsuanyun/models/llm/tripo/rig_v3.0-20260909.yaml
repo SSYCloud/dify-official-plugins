@@ -1,0 +1,8 @@
+model: tripo/rig_v3.0-20260909
+label:
+  en_US: Tripo 自动绑骨 v3.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

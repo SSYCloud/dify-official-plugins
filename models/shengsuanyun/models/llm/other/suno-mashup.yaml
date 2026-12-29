@@ -1,0 +1,8 @@
+model: suno-mashup
+label:
+  en_US: Suno-mashup
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

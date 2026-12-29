@@ -1,0 +1,8 @@
+model: black-forest-labs/flux-kontext-pro
+label:
+  en_US: Flux-kontext-pro
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

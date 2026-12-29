@@ -1,0 +1,8 @@
+model: ali/wan3.0-video
+label:
+  en_US: Wan 3.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: ali/wan2.2-animate-move
+label:
+  en_US: 通义万相2.2-数字人-Animate-图生动作
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

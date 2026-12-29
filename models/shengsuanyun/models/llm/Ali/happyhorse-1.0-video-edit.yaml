@@ -1,0 +1,8 @@
+model: ali/happyhorse-1.0-video-edit
+label:
+  en_US: HappyHorse-1.0-Video-Edit
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: bytedance/jimeng_ti2v_v30_pro
+label:
+  en_US: 即梦3.0Pro-视频
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

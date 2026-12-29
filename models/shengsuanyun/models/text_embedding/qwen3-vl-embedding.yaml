@@ -1,0 +1,10 @@
+model: ali/qwen3-vl-embedding
+label:
+  en_US: Qwen3-VL-Embedding
+model_type: text-embedding
+model_properties:
+  context_size: 320000
+pricing:
+  input: '0.7'
+  currency: CNY
+  unit: '0.000001'

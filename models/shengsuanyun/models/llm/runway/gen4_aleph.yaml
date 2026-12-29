@@ -1,0 +1,8 @@
+model: runway/gen4_aleph
+label:
+  en_US: Gen4 Aleph
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

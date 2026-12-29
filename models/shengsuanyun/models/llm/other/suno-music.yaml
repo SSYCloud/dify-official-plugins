@@ -1,0 +1,8 @@
+model: suno-music
+label:
+  en_US: Suno-music
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

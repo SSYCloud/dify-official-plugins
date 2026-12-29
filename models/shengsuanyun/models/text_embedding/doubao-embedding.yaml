@@ -1,9 +1,10 @@
-name: Doubao-embedding
 model: bytedance/doubao-embedding
+label:
+  en_US: Doubao-embedding
 model_type: text-embedding
 model_properties:
   context_size: 4096
 pricing:
-  input: '0.005000'
-  unit: '0.000001'
+  input: '0.5'
   currency: CNY
+  unit: '0.000001'

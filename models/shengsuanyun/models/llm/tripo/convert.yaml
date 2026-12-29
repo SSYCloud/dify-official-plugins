@@ -1,0 +1,8 @@
+model: tripo/convert
+label:
+  en_US: Tripo 格式转换
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

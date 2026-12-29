@@ -1,0 +1,8 @@
+model: tripo/image-to-splat
+label:
+  en_US: Tripo 高斯泼溅
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

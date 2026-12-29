@@ -1,0 +1,8 @@
+model: google/gemini-3.1-flash-lite-image
+label:
+  en_US: Gemini 3.1 Flash Lite Image
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

@@ -1,0 +1,8 @@
+model: ali/wan2.2-kf2v-flash
+label:
+  en_US: 通义万相2.2-首尾帧-Flash
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

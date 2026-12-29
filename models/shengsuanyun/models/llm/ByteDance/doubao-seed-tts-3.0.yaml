@@ -1,0 +1,8 @@
+model: bytedance/doubao-seed-tts-3.0
+label:
+  en_US: Doubao Seed TTS 3.0
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

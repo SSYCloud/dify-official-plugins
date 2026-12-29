@@ -1,0 +1,8 @@
+model: black-forest-labs/flux-kontext-dev-lora
+label:
+  en_US: Flux-kontext-dev-lora
+model_type: llm
+features:
+- polling
+model_properties:
+  mode: chat

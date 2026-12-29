@@ -1,137 +1,29 @@
-# Dify Plugin Development Guide
+# 维护胜算云 Dify 插件
 
-Welcome to Dify plugin development! This guide will help you get started quickly.
+首次使用时安装 Python 3.12 和 Dify 插件 CLI，然后在仓库根目录创建虚拟环境。
 
-## Plugin Types
-
-Dify plugins extend three main capabilities:
-
-| Type | Description | Example |
-|------|-------------|---------|
-| **Tool** | Perform specific tasks | Google Search, Stable Diffusion |
-| **Model** | AI model integrations | OpenAI, Anthropic |
-| **Endpoint** | HTTP services | Custom APIs, integrations |
-
-You can create:
-- **Tool**: Tool provider with optional endpoints (e.g., Discord bot)
-- **Model**: Model provider only
-- **Extension**: Simple HTTP service
-
-## Setup
-
-### Requirements
-- Python 3.11+
-- Dependencies: `pip install -r requirements.txt`
-
-## Development Process
-
-<details>
-<summary><b>1. Manifest Structure</b></summary>
-
-Edit `manifest.yaml` to describe your plugin:
-
-```yaml
-version: 0.1.0                  # Required: Plugin version
-type: plugin                    # Required: plugin or bundle
-author: YourOrganization        # Required: Organization name
-label:                          # Required: Multi-language names
-  en_US: Plugin Name
-  zh_Hans: 插件名称
-created_at: 2023-01-01T00:00:00Z # Required: Creation time (RFC3339)
-icon: assets/icon.png           # Required: Icon path
-
-# Resources and permissions
-resource:
-  memory: 268435456            # Max memory (bytes)
-  permission:
-    tool:
-      enabled: true            # Tool permission
-    model:
-      enabled: true            # Model permission
-      llm: true
-      text_embedding: false
-      # Other model types...
-    # Other permissions...
-
-# Extensions definition
-plugins:
-  tools:
-    - tools/my_tool.yaml       # Tool definition files
-  models:
-    - models/my_model.yaml     # Model definition files
-  endpoints:
-    - endpoints/my_api.yaml    # Endpoint definition files
-
-# Runtime metadata
-meta:
-  version: 0.0.1               # Manifest format version
-  arch:
-    - amd64
-    - arm64
-  runner:
-    language: python
-    version: "3.12"
-    entrypoint: main
+```sh
+python3.12 -m venv models/shengsuanyun/.venv
+models/shengsuanyun/.venv/bin/python -m pip install -r models/shengsuanyun/requirements.txt
 ```
 
-**Restrictions:**
-- Cannot extend both tools and models
-- Must have at least one extension
-- Cannot extend both models and endpoints
-- Limited to one supplier per extension type
-</details>
+## 更新并打包
 
-<details>
-<summary><b>2. Implementation Examples</b></summary>
+发布新版本前，手动更新插件目录下 `manifest.yaml` 的顶层 `version` 和 `pyproject.toml` 的项目版本。每次在仓库根目录执行以下命令。
 
-Study these examples to understand plugin implementation:
-
-- [OpenAI](https://github.com/langgenius/dify-plugin-sdks/tree/main/python/examples/openai) - Model provider
-- [Google Search](https://github.com/langgenius/dify-plugin-sdks/tree/main/python/examples/google) - Tool provider
-- [Neko](https://github.com/langgenius/dify-plugin-sdks/tree/main/python/examples/neko) - Endpoint group
-</details>
-
-<details>
-<summary><b>3. Testing & Debugging</b></summary>
-
-1. Copy `.env.example` to `.env` and configure:
-   ```
-   INSTALL_METHOD=remote
-   REMOTE_INSTALL_URL=debug.dify.ai:5003
-   REMOTE_INSTALL_KEY=your-debug-key
-   ```
-
-2. Run your plugin: 
-   ```bash
-   python -m main
-   ```
-
-3. Refresh your Dify instance to see the plugin (marked as "debugging")
-</details>
-
-<details>
-<summary><b>4. Publishing</b></summary>
-
-#### Manual Packaging
-```bash
-dify-plugin plugin package ./YOUR_PLUGIN_DIR
+```sh
+models/shengsuanyun/.venv/bin/python models/shengsuanyun/scripts/sync_models.py --package
 ```
 
-#### Automated GitHub Workflow
+脚本依次同步模型、检查版本、运行单元测试并调用 Dify CLI。成功后在仓库根目录生成 `shengsuanyun-<版本>.difypkg`，替换已有的同版本包。失败时保留原包。发布到市场需手动完成。
 
-Configure GitHub Actions to automate PR creation:
+同步只读取公开目录，无需密钥。省略 `--package` 可单独更新模型配置、各类型的 `_position.yaml` 和 `media_inputs.json`。如果有旧文件需要移除，脚本会先列出清单并停止写入。核对清单后，在上述命令末尾追加 `--prune` 重新运行。
 
-1. Create a Personal Access Token for your forked repository
-2. Add it as `PLUGIN_ACTION` secret in your source repo
-3. Create `.github/workflows/plugin-publish.yml`
+- 对话和多媒体分别选取支持 `/v1/chat/completions`、`/v1/tasks/generations` 的模型。相同 ID 优先走对话。没有厂商前缀或带 `:thinking` 的 ID 只在文件路径中调整，发送时保留原值。
+- 文本向量按 `/v1/embeddings` 筛选。网关的对话单价已经是每百万 token 的价格。控制台向量目录的金额为对应币种的万分之一。两者都由 Dify 按 `unit: 0.000001` 计算。
+- 语音合成从多媒体目录中的 Runway 输入定义读取音色和字数限制。其他语音任务按各自的多媒体参数使用。
+- 单元测试模拟推理请求。使用真实密钥保存配置或调用模型会产生费用。
 
-When you create a release, the action will:
-- Package your plugin
-- Create a PR to your fork
+自部署环境首次估算 token 数量时，Dify SDK 的 `tiktoken` 会从 `openaipublic.blob.core.windows.net` 获取 GPT-2 词表。限制外网的环境可提前在可联网的相同依赖环境中设置 `TIKTOKEN_CACHE_DIR`，运行 `python -c 'import tiktoken; tiktoken.get_encoding("gpt2")'`，再将缓存目录挂载到插件进程并设置同名环境变量。
 
-[Detailed workflow documentation](https://docs.dify.ai/plugins/publish-plugins/plugin-auto-publish-pr)
-</details>
-
-## Privacy Policy
-
-If publishing to the Marketplace, provide a privacy policy in [PRIVACY.md](PRIVACY.md).
+新插件标识是 `ssycloud/shengsuanyun`，与旧供应商的工作流引用相互独立。
