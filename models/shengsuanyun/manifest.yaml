@@ -2,6 +2,8 @@ version: 0.0.1
 type: plugin
 author: ssycloud
 name: shengsuanyun
+tags:
+  - agent
 label:
   en_US: ShengSuanYun AI Gateway
   zh_Hans: 胜算云 AI 网关
